@@ -1,9 +1,7 @@
 <h1 align="center">Hi 👋, I'm Dalila FARES</h1>
 <h3 align="center">Junior UX/UI Designer | UI Design | AI-Powered Interfaces</h3>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=dalilafares&label=Profile%20views&color=0e75b6&style=flat" alt="dalilafares" />
-</p>
+
 
 - 🌱 Currently improving my skills in **UI design systems, UX for SaaS, and AI product UX**
 - ✨ I build **clean, modern interfaces** for web apps (dashboards, settings, onboarding)
